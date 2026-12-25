@@ -1,0 +1,46 @@
+{
+  "name": "Stutter Pop",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EuVe",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/stutter-pop-arm32.so",
+  "file64": "VST/stutter-pop-arm64.so",
+  "description": "Stutter Pop: gesture stutter/glitch effect that plays Stutter Edit 1 and 2 banks, with 16 hold-to-play pads, an MPCe XY morph between four variations of each gesture, and a neon glitch UI with live spectrum, meters and gesture visualizers.",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT",
+  "shortName": "StutterPop",
+  "knobs": [
+    {
+      "parameter": 4,
+      "label": "Gesture"
+    },
+    {
+      "parameter": 5,
+      "label": "Morph X"
+    },
+    {
+      "parameter": 6,
+      "label": "Morph Y"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 2,
+      "label": "Bank"
+    },
+    {
+      "parameter": 7,
+      "label": "Intens"
+    },
+    {
+      "parameter": 1,
+      "label": "Mix"
+    }
+  ]
+}

@@ -29,6 +29,10 @@ Preferences > Enhancements (Beta) > Enable Enhancements and External Plugin Supp
 
 Each zip also has an INSTALL.txt.
 
+## Source
+
+Full MPC Plugin SDK project: `src/` (engine and plugin), `skin/` (skin builder), `skins/` (built skin), `ui.json`, `plugin.json`, plus the original notes in `PLUGIN-NOTES.md`. Build with `python3 tools/build.py "plugins/Stutter Pop" --target all` from the SDK.
+
 *Screens above are rendered with the MPC Plugin SDK previewer; XY pads and live meters are drawn by the MPC itself.*
 
 ---
