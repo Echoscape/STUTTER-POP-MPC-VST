@@ -1,0 +1,24 @@
+{
+  "kit": { "theme": "cyan", "accent": "ffff24d6" },
+  "qlinkGroups": "rows",
+  "pages": [
+    {
+      "name": "PLAY",
+      "controls": [
+        { "param": "Pad",       "widget": "knob" },
+        { "param": "Bank",      "widget": "knob" },
+        { "param": "Page",      "widget": "knob", "overlay": "menu" },
+        { "param": "Pad Mode",  "widget": "switch" },
+        { "param": "Morph X",   "widget": "knob" },
+        { "param": "Morph Y",   "widget": "knob" },
+        { "param": "Intensity", "widget": "fader" },
+        { "param": "Mix",       "widget": "fader" },
+        { "param": "Morph",     "widget": "switch" },
+        { "param": "Snap",      "widget": "switch" },
+        { "param": "Output",    "widget": "fader" },
+        { "widget": "text", "text": "ECHOSCAPE // NEON GRID" }
+      ]
+    }
+  ],
+  "style": { "background": "ff07060d", "text": "fff0faff", "muted": "ff5fa8b8" }
+}

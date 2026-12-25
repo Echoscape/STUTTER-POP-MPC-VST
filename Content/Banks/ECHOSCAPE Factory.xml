@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bank version="2.1.0" name="ECHOSCAPE Factory">
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Sugar Roll" empty="0">
+    <StutterRateValueSet></StutterRateValueSet>
+    <Effects>
+      <Gate active="1" tail="0.4"><Width start="1.0" end="0.5"/></Gate><Highpass active="1"><Cutoff start="20" end="900"/></Highpass>
+      <GestureProcessor stutterActive="1" palindromeActive="0" releaseMode="1" gestureLength="2" grid="5">
+        <StutterRate start="1/8|n|rhythm" end="1/64|n|rhythm" alpha="4"/>
+        
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Glass Steps" empty="0">
+    <StutterRateValueSet><PeriodicValue value="1/4|n|rhythm"/><PeriodicValue value="1/8|n|rhythm"/><PeriodicValue value="1/16|n|rhythm"/><PeriodicValue value="1/32|n|rhythm"/></StutterRateValueSet>
+    <Effects>
+      <Pan active="1"><Width start="0.2" end="1.0"/></Pan><Reverb active="1"><Size start="3"/><DryWet start="0.1" end="0.35"/></Reverb>
+      <GestureProcessor stutterActive="1" palindromeActive="0" releaseMode="1" gestureLength="2" grid="5" stepActive="1" stepMode="2">
+        <StutterRate start="1/4|n|rhythm" end="1/32|n|rhythm"/>
+        <StepTime start="1/8|n|rhythm" end="1/8|n|rhythm"/>
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Pitch Riser" empty="0">
+    <StutterRateValueSet></StutterRateValueSet>
+    <Effects>
+      <Gate active="1" tail="0.3"><Width start="0.9" end="0.6"/></Gate><Lowpass active="1"><Cutoff start="2000" end="18000"/></Lowpass>
+      <GestureProcessor stutterActive="1" palindromeActive="0" releaseMode="1" gestureLength="2" grid="5">
+        <StutterRate start="48|note" end="84|note"/>
+        
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Tape Drop" empty="0">
+    <StutterRateValueSet></StutterRateValueSet>
+    <Effects>
+      <Tapestop active="1"><Slowdown start="0.0" end="0.95" alpha="6"/></Tapestop>
+      <GestureProcessor stutterActive="1" palindromeActive="0" releaseMode="1" gestureLength="4" grid="5">
+        <StutterRate start="1/8|n|rhythm" end="1/8|n|rhythm"/>
+        
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Bubble Gate" empty="0">
+    <StutterRateValueSet></StutterRateValueSet>
+    <Effects>
+      <Gate active="1" tail="0.2"><Width start="0.35" end="0.35"/></Gate><Phaser active="1" numPoles="6"><Cutoff start="400" end="4000"/><Amount start="0.6"/><SweepRate start="2|hz" end="2|hz"/><DryWet start="0.7"/></Phaser>
+      <GestureProcessor stutterActive="1" palindromeActive="0" releaseMode="1" gestureLength="2" grid="5">
+        <StutterRate start="1/16|n|rhythm" end="1/16|n|rhythm"/>
+        
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Crush Spiral" empty="0">
+    <StutterRateValueSet></StutterRateValueSet>
+    <Effects>
+      <Crusher active="1"><BitDepth start="12" end="3"/><DryWet start="1"/></Crusher><Lofi active="1"><SampleRate start="22000" end="3000"/></Lofi>
+      <GestureProcessor stutterActive="1" palindromeActive="0" releaseMode="1" gestureLength="2" grid="5">
+        <StutterRate start="1/16|n|rhythm" end="1/128|n|rhythm" alpha="6"/>
+        
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Palindrome Pop" empty="0">
+    <StutterRateValueSet></StutterRateValueSet>
+    <Effects>
+      <Flanger active="1"><Delay start="1|ms" end="6|ms"/><Feedback start="0.6"/><DryWet start="0.5"/></Flanger>
+      <GestureProcessor stutterActive="1" palindromeActive="1" releaseMode="0" gestureLength="4" grid="5">
+        <StutterRate start="1/4|n|rhythm" end="1/32|n|rhythm"/>
+        
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Trip Skip" empty="0">
+    <StutterRateValueSet><PeriodicValue value="1/4|t|rhythm"/><PeriodicValue value="1/8|t|rhythm"/><PeriodicValue value="1/16|t|rhythm"/><PeriodicValue value="1/32|t|rhythm"/></StutterRateValueSet>
+    <Effects>
+      <Delay active="1"><Left><Time start="1/8|t|rhythm" end="1/8|t|rhythm"/><Feedback start="40"/><DryWet start="30"/></Left><Right><Time start="1/4|t|rhythm" end="1/4|t|rhythm"/><Feedback start="40"/><DryWet start="30"/></Right></Delay>
+      <GestureProcessor stutterActive="1" palindromeActive="0" releaseMode="1" gestureLength="2" grid="5" stepActive="1" stepMode="3">
+        <StutterRate start="1/8|t|rhythm" end="1/32|t|rhythm"/>
+        <StepTime start="1/8|t|rhythm" end="1/8|t|rhythm"/>
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Random Shards" empty="0">
+    <StutterRateValueSet><PeriodicValue value="1/8|n|rhythm"/><PeriodicValue value="1/16|n|rhythm"/><PeriodicValue value="1/32|n|rhythm"/><PeriodicValue value="1/64|n|rhythm"/><PeriodicValue value="60|note"/></StutterRateValueSet>
+    <Effects>
+      <Pan active="1"><Width start="1.0"/></Pan><Distortion active="1"><DriveLowBand start="0.4"/><Tone start="0.7"/><DryWet start="0.4"/></Distortion>
+      <GestureProcessor stutterActive="1" palindromeActive="0" releaseMode="1" gestureLength="2" grid="5" stepActive="1" stepMode="5">
+        <StutterRate start="1/8|n|rhythm" end="1/64|n|rhythm"/>
+        <StepTime start="1/16|n|rhythm" end="1/16|n|rhythm"/>
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Slush Wash" empty="0">
+    <StutterRateValueSet></StutterRateValueSet>
+    <Effects>
+      <Reverb active="1"><Size start="12"/><DryWet start="0.2" end="0.7"/><Damping start="0.5"/></Reverb><Chorus active="1"><DryWet start="0.4"/></Chorus><Lowpass active="1"><Cutoff start="9000" end="1500"/></Lowpass>
+      <GestureProcessor stutterActive="1" palindromeActive="0" releaseMode="2" gestureLength="1" grid="5">
+        <StutterRate start="1/4|n|rhythm" end="1/8|n|rhythm"/>
+        
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Comb Laser" empty="0">
+    <StutterRateValueSet></StutterRateValueSet>
+    <Effects>
+      <CombFilter active="1"><Frequency start="200|hz" end="2400|hz"/><Feedback start="0.85"/><DryWet start="0.8"/></CombFilter>
+      <GestureProcessor stutterActive="1" palindromeActive="0" releaseMode="1" gestureLength="2" grid="5">
+        <StutterRate start="1/16|n|rhythm" end="1/32|n|rhythm"/>
+        
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Buffer Scan" empty="0">
+    <StutterRateValueSet></StutterRateValueSet>
+    <Effects>
+      <Gate active="1" tail="0.5"><Width start="0.8"/></Gate><Position active="1" movementMode="1" gridSize="2"><Left start="0.0" end="0.9"/></Position>
+      <GestureProcessor stutterActive="1" palindromeActive="0" releaseMode="1" gestureLength="2" grid="5">
+        <StutterRate start="1/16|n|rhythm" end="1/16|n|rhythm"/>
+        
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Reverse Flick" empty="0">
+    <StutterRateValueSet></StutterRateValueSet>
+    <Effects>
+      <Highpass active="1"><Cutoff start="60" end="300"/></Highpass><Position active="1" reverseLeft="1"><Left start="0.0"/></Position>
+      <GestureProcessor stutterActive="1" palindromeActive="0" releaseMode="1" gestureLength="2" grid="5">
+        <StutterRate start="1/8|n|rhythm" end="1/32|n|rhythm"/>
+        
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Wobble Bass" empty="0">
+    <StutterRateValueSet></StutterRateValueSet>
+    <Effects>
+      <Lowpass active="1"><Cutoff start="300" end="300"><Point value="2500" position="0.25"/><Point value="300" position="0.5"/><Point value="2500" position="0.75"/></Cutoff><Resonance start="4"/></Lowpass><Distortion active="1"><DriveLowBand start="0.3"/><DryWet start="0.5"/></Distortion>
+      <GestureProcessor stutterActive="1" palindromeActive="0" releaseMode="1" gestureLength="2" grid="5">
+        <StutterRate start="1/8|n|rhythm" end="1/8|n|rhythm"/>
+        
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Hyper Build" empty="0">
+    <StutterRateValueSet></StutterRateValueSet>
+    <Effects>
+      <Highpass active="1"><Cutoff start="30" end="2500" alpha="5"/></Highpass><Reverb active="1"><Size start="8"/><DryWet start="0.0" end="0.5"/></Reverb><Pan active="1"><Width start="0.0" end="1.0"/></Pan>
+      <GestureProcessor stutterActive="1" palindromeActive="0" releaseMode="1" gestureLength="0" grid="5">
+        <StutterRate start="1/4|n|rhythm" end="1/128|n|rhythm" alpha="8"/>
+        
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Freeze Halo" empty="0">
+    <StutterRateValueSet></StutterRateValueSet>
+    <Effects>
+      <Reverb active="1"><Size start="15"/><DryWet start="0.6"/></Reverb><Chorus active="1"><DryWet start="0.5"/><StereoSpread start="1"/></Chorus>
+      <GestureProcessor stutterActive="1" palindromeActive="0" releaseMode="4" gestureLength="1" grid="5">
+        <StutterRate start="1/2|n|rhythm" end="1/2|n|rhythm"/>
+        
+      </GestureProcessor>
+    </Effects>
+  </Gesture>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+  <Gesture name="Empty" empty="1"/>
+</Bank>
